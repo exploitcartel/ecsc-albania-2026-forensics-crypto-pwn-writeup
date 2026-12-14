@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img">
+<style>
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-56}}
+@keyframes road{to{stroke-dashoffset:-64}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.pulse{animation:pulse 1.7s ease-in-out infinite}
+.flow{stroke-dasharray:10 8;animation:flow 1.4s linear infinite}
+.road{stroke-dasharray:32 32;animation:road 1.6s linear infinite}
+.blink{animation:blink 1.2s steps(2) infinite}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b14"/><stop offset="1" stop-color="#1c1030"/></linearGradient><pattern id="stars" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="6" cy="9" r="1.2" fill="#8a7ab8" opacity=".5"/><circle cx="30" cy="30" r="0.9" fill="#8a7ab8" opacity=".4"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffb020"/></marker><filter id="blur"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect width="1100" height="500" rx="18" fill="url(#bg)"/><rect width="1100" height="500" rx="18" fill="url(#stars)"/>
+<text x="40.0" y="52.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#fbf4ff" text-anchor="start" letter-spacing="3">THE COEFFICIENTS ALWAYS ADD UP TO ONE</text>
+<text x="40.0" y="80.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="normal" fill="#6c5f8c" text-anchor="start">integer Lagrange coefficients at 0, so the shares of all parties add up to the secret d</text>
+<rect x="40.0" y="112.0" width="560.0" height="40.0" rx="8" fill="#171225" stroke="#3df0ff" stroke-width="2"/>
+<text x="56.0" y="137.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#b9aedc" text-anchor="start">n_ops=1</text>
+<text x="150.0" y="137.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#fbf4ff" text-anchor="start">[2, -1]</text>
+<rect x="500.0" y="118.0" width="88.0" height="28.0" rx="6" fill="#1a2a0a" stroke="#b6ff3d" stroke-width="2"/>
+<text x="544.0" y="137.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#b6ff3d" text-anchor="middle">sum = 1</text>
+<rect x="40.0" y="162.0" width="560.0" height="40.0" rx="8" fill="#171225" stroke="#ff3d9a" stroke-width="2"/>
+<text x="56.0" y="187.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#b9aedc" text-anchor="start">n_ops=2</text>
+<text x="150.0" y="187.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#fbf4ff" text-anchor="start">[3, -3, 1]</text>
+<rect x="500.0" y="168.0" width="88.0" height="28.0" rx="6" fill="#1a2a0a" stroke="#b6ff3d" stroke-width="2"/>
+<text x="544.0" y="187.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#b6ff3d" text-anchor="middle">sum = 1</text>
+<rect x="40.0" y="212.0" width="560.0" height="40.0" rx="8" fill="#171225" stroke="#3df0ff" stroke-width="2"/>
+<text x="56.0" y="237.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#b9aedc" text-anchor="start">n_ops=3</text>
+<text x="150.0" y="237.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#fbf4ff" text-anchor="start">[4, -6, 4, -1]</text>
+<rect x="500.0" y="218.0" width="88.0" height="28.0" rx="6" fill="#1a2a0a" stroke="#b6ff3d" stroke-width="2"/>
+<text x="544.0" y="237.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#b6ff3d" text-anchor="middle">sum = 1</text>
+<rect x="40.0" y="262.0" width="560.0" height="40.0" rx="8" fill="#171225" stroke="#ff3d9a" stroke-width="2"/>
+<text x="56.0" y="287.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#b9aedc" text-anchor="start">n_ops=4</text>
+<text x="150.0" y="287.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#fbf4ff" text-anchor="start">[5, -10, 10, -5, 1]</text>
+<rect x="500.0" y="268.0" width="88.0" height="28.0" rx="6" fill="#1a2a0a" stroke="#b6ff3d" stroke-width="2"/>
+<text x="544.0" y="287.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#b6ff3d" text-anchor="middle">sum = 1</text>
+<rect x="40.0" y="312.0" width="560.0" height="40.0" rx="8" fill="#171225" stroke="#3df0ff" stroke-width="2"/>
+<text x="56.0" y="337.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#b9aedc" text-anchor="start">n_ops=5</text>
+<text x="150.0" y="337.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#fbf4ff" text-anchor="start">[6, -15, 20, -15, 6, -1]</text>
+<rect x="500.0" y="318.0" width="88.0" height="28.0" rx="6" fill="#1a2a0a" stroke="#b6ff3d" stroke-width="2"/>
+<text x="544.0" y="337.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#b6ff3d" text-anchor="middle">sum = 1</text>
+<text x="40.0" y="388.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#ffb020" text-anchor="start">so  sum(all shares) = d (mod phi)  for any number of operators</text>
+<rect x="640.0" y="112.0" width="420.0" height="276.0" rx="14" fill="#171225" stroke="#ffb020" stroke-width="2.5"/>
+<text x="660.0" y="142.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffb020" text-anchor="start">the attack with n_ops = 1</text>
+<text x="660.0" y="176.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#fbf4ff" text-anchor="start">1. the server holds 1 share, you hold 1</text>
+<text x="660.0" y="202.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#fbf4ff" text-anchor="start">2. ask for a partial decryption of enc_flag:</text>
+<text x="676.0" y="224.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#3df0ff" text-anchor="start">partial = enc^server_share mod n</text>
+<text x="660.0" y="252.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#fbf4ff" text-anchor="start">3. multiply by your own share:</text>
+<text x="676.0" y="274.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#ff3d9a" text-anchor="start">partial * enc^your_share mod n</text>
+<text x="660.0" y="302.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#fbf4ff" text-anchor="start">4. that is  enc^(s1+s2) = enc^d = the plaintext</text>
+<text x="660.0" y="328.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#fbf4ff" text-anchor="start">5. convert the number to bytes</text>
+<rect x="660.0" y="342.0" width="380.0" height="34.0" rx="8" fill="#1a2a0a" stroke="#b6ff3d" stroke-width="2"/>
+<text x="850.0" y="364.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13" font-weight="bold" fill="#b6ff3d" text-anchor="middle">the flag of the vault</text>
+<rect x="40.0" y="412.0" width="1020.0" height="62.0" rx="12" fill="#171225" stroke="#ff5a5a" stroke-width="2.5"/>
+<text x="60.0" y="440.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#fbf4ff" text-anchor="start">fix: never give a user a share and also an oracle that uses the other share</text>
+<text x="60.0" y="462.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#b9aedc" text-anchor="start">a threshold scheme needs a share that the other party does not control</text>
+</svg>

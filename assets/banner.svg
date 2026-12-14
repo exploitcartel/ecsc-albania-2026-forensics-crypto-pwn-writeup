@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img">
+<style>
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-56}}
+@keyframes road{to{stroke-dashoffset:-64}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.pulse{animation:pulse 1.7s ease-in-out infinite}
+.flow{stroke-dasharray:10 8;animation:flow 1.4s linear infinite}
+.road{stroke-dasharray:32 32;animation:road 1.6s linear infinite}
+.blink{animation:blink 1.2s steps(2) infinite}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b14"/><stop offset="1" stop-color="#1c1030"/></linearGradient><pattern id="stars" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="6" cy="9" r="1.2" fill="#8a7ab8" opacity=".5"/><circle cx="30" cy="30" r="0.9" fill="#8a7ab8" opacity=".4"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffb020"/></marker><filter id="blur"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect width="1200" height="460" rx="18" fill="url(#bg)"/><rect width="1200" height="460" rx="18" fill="url(#stars)"/>
+<path d="M-20,380 C300,330 520,420 820,360 S1100,330 1230,350" fill="none" stroke="#241a3a" stroke-width="64" stroke-linecap="round"/>
+<path d="M-20,380 C300,330 520,420 820,360 S1100,330 1230,350" fill="none" stroke="#ffb020" stroke-width="4" class="road" opacity=".9"/>
+<line x1="420" y1="330" x2="420" y2="282" stroke="#b9aedc" stroke-width="3"/>
+<rect x="342.0" y="224.0" width="156.0" height="58.0" rx="8" fill="#171225" stroke="#3df0ff" stroke-width="2.5"/>
+<text x="420.0" y="248.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#3df0ff" text-anchor="middle">SCADA BREACH</text>
+<text x="420.0" y="270.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#b9aedc" text-anchor="middle">300 pts  Forensics</text>
+<circle cx="420" cy="282" r="5" fill="#3df0ff" class="pulse"/>
+<line x1="590" y1="350" x2="590" y2="302" stroke="#b9aedc" stroke-width="3"/>
+<rect x="512.0" y="244.0" width="156.0" height="58.0" rx="8" fill="#171225" stroke="#ff3d9a" stroke-width="2.5"/>
+<text x="590.0" y="268.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#ff3d9a" text-anchor="middle">CARBON CIPHER</text>
+<text x="590.0" y="290.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#b9aedc" text-anchor="middle">300 pts  Crypto</text>
+<circle cx="590" cy="302" r="5" fill="#ff3d9a" class="pulse"/>
+<line x1="760" y1="370" x2="760" y2="322" stroke="#b9aedc" stroke-width="3"/>
+<rect x="682.0" y="264.0" width="156.0" height="58.0" rx="8" fill="#171225" stroke="#ffb020" stroke-width="2.5"/>
+<text x="760.0" y="288.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#ffb020" text-anchor="middle">ZECHEN TRESOR</text>
+<text x="760.0" y="310.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#b9aedc" text-anchor="middle">200 pts  Crypto</text>
+<circle cx="760" cy="322" r="5" fill="#ffb020" class="pulse"/>
+<line x1="930" y1="340" x2="930" y2="292" stroke="#b9aedc" stroke-width="3"/>
+<rect x="852.0" y="234.0" width="156.0" height="58.0" rx="8" fill="#171225" stroke="#b6ff3d" stroke-width="2.5"/>
+<text x="930.0" y="258.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#b6ff3d" text-anchor="middle">TIDE MONITOR</text>
+<text x="930.0" y="280.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#b9aedc" text-anchor="middle">350 pts  Pwn</text>
+<circle cx="930" cy="292" r="5" fill="#b6ff3d" class="pulse"/>
+<line x1="1100" y1="326" x2="1100" y2="278" stroke="#b9aedc" stroke-width="3"/>
+<rect x="1022.0" y="220.0" width="156.0" height="58.0" rx="8" fill="#171225" stroke="#ff5a5a" stroke-width="2.5"/>
+<text x="1100.0" y="244.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="bold" fill="#ff5a5a" text-anchor="middle">HEAP SCHLEUSE</text>
+<text x="1100.0" y="266.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#b9aedc" text-anchor="middle">400 pts  Pwn</text>
+<circle cx="1100" cy="278" r="5" fill="#ff5a5a" class="pulse"/>
+<text x="58.0" y="96.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="800" fill="#ff3d9a" text-anchor="start" letter-spacing="4">TIRANA</text>
+<text x="58.0" y="152.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="800" fill="#3df0ff" text-anchor="start" letter-spacing="4">TO BOCHUM</text>
+<text x="60.0" y="196.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="normal" fill="#d9cff2" text-anchor="start">Forensics, crypto and pwn: five stops on the road to the Ruhr area.</text>
+<rect x="60" y="222" width="104" height="30" rx="15" fill="#3df0ff"/><text x="112.0" y="241.2" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="bold" fill="#0d0b14" text-anchor="middle">FORENSICS</text>
+<rect x="174" y="222" width="80" height="30" rx="15" fill="#ff3d9a"/><text x="214.0" y="241.2" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="bold" fill="#0d0b14" text-anchor="middle">CRYPTO</text>
+<rect x="264" y="222" width="60" height="30" rx="15" fill="#b6ff3d"/><text x="294.0" y="241.2" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="bold" fill="#0d0b14" text-anchor="middle">PWN</text>
+<text x="1140.0" y="80.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="54" font-weight="800" fill="#ffb020" text-anchor="end" letter-spacing="2">1550</text>
+<text x="1140.0" y="106.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="bold" fill="#b9aedc" text-anchor="end" letter-spacing="2">points</text>
+<text x="1140.0" y="440.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#5a4d7a" text-anchor="end">exploitcartel</text>
+</svg>
